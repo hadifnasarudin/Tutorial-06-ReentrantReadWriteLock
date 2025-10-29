@@ -1,3 +1,5 @@
+package Week_01;
+
 public class MySleep  extends Thread{
 
     public static void main(String[]args){

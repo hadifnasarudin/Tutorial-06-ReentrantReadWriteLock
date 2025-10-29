@@ -1,3 +1,5 @@
+package Week_02;
+
 public class InterruptExample implements Runnable {
     @Override
     public void run() {
